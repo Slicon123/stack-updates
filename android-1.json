@@ -1,13 +1,13 @@
 {
- "id": "98a119ee-2867-40bf-a12d-ee465253b49b",
- "createdAt": "2026-12-29T18:32:54.655Z",
+ "id": "a143bfd7-2d00-43d9-a374-3712b7e716c0",
+ "createdAt": "2026-12-30T04:36:49.133Z",
  "runtimeVersion": "1",
  "launchAsset": {
-  "key": "d29ba16ec11cf3b91db14611c084315c",
-  "hash": "3_fVToOnMU-QmKzwFdcnkqVs6kC0MXsom8ZvjNGNbGI",
+  "key": "2c44577953123c704a596dcc48f934a9",
+  "hash": "ip3uZlqHlcR8UUieBApZ1XTqDseoxSM_tycRqghbaBQ",
   "contentType": "application/javascript",
   "fileExtension": ".bundle",
-  "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/d29ba16ec11cf3b91db14611c084315c"
+  "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/2c44577953123c704a596dcc48f934a9"
  },
  "assets": [
   {
@@ -1907,7 +1907,7 @@
    "name": "Stack",
    "slug": "stack",
    "scheme": "stackgym",
-   "version": "0.7.3",
+   "version": "0.7.4",
    "runtimeVersion": "1",
    "updates": {
     "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/android-1.json",
