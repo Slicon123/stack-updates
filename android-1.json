@@ -1,13 +1,13 @@
 {
- "id": "26a65d2e-4843-4c59-8482-8904bb9d64a0",
- "createdAt": "2026-12-31T05:37:59.123Z",
+ "id": "32b97760-9971-48bb-9ec9-1a6b474aee4d",
+ "createdAt": "2026-12-31T11:05:45.290Z",
  "runtimeVersion": "1",
  "launchAsset": {
-  "key": "edd16b345df25107f4039f5db9b8a311",
-  "hash": "hQv0J6lnYI04cdufzUB9GfQAlhmBfta1va2NxoRYTAA",
+  "key": "3a4ba22a750a3930896138689f3a9875",
+  "hash": "nd7upf1bwgAmSY8cNmZkHAhQAGXEXp_yD4oGQUrteW8",
   "contentType": "application/javascript",
   "fileExtension": ".bundle",
-  "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/edd16b345df25107f4039f5db9b8a311"
+  "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/3a4ba22a750a3930896138689f3a9875"
  },
  "assets": [
   {
@@ -732,6 +732,20 @@
    "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/6e308ca7ae12835e013c8e9fa80c125d"
   },
   {
+   "key": "bff8841dd44c4e597ed66f544f2c5926",
+   "hash": "mxNI5z9va93Jds2iCuJuMv-noVJ5B1zEZYmkfMzEpoI",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/bff8841dd44c4e597ed66f544f2c5926"
+  },
+  {
+   "key": "20278acf2c5f6d0b2f665f724300a93e",
+   "hash": "2S_3KmcaRPMo2Og44crlt5hqWtyHZSNoTBlPicj_wS0",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/20278acf2c5f6d0b2f665f724300a93e"
+  },
+  {
    "key": "8ae23b7243eaed61cbc94064b9c18de4",
    "hash": "4tpH5Lbcx_I8b7Jfts9NzQiR11ORHLUtZFRK0jCdP1o",
    "contentType": "image/webp",
@@ -844,6 +858,20 @@
    "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/fdbbc0fc8852fd35b90f594553f9b990"
   },
   {
+   "key": "759a86271c6ae5a4579355611fb1b275",
+   "hash": "pA6c5PPfkQdWnRs6YPKUMrqeSbsc2JEdzfo7k_z7iN0",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/759a86271c6ae5a4579355611fb1b275"
+  },
+  {
+   "key": "4ef655b123d25ee97d6913e13e9b2c90",
+   "hash": "9nh4G2s7uXt9WOZBAydE90hfZGDUBjFO9w_MRwwC_Bs",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/4ef655b123d25ee97d6913e13e9b2c90"
+  },
+  {
    "key": "ca726fb49d4cc4912040b18f92ece17a",
    "hash": "zaeeLomBoZva1ZJjoTfiDGpWgtHCvd-0KXUBSPqtlm0",
    "contentType": "image/webp",
@@ -884,6 +912,20 @@
    "contentType": "image/webp",
    "fileExtension": ".webp",
    "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/1aa16c5213ff59367376c5144e720fb5"
+  },
+  {
+   "key": "e1860ade6f2b82f4f69fdef580bb57c7",
+   "hash": "1h80zYpVg06I5RCS7dDkrG-A22DAtTAB89GYl612Kz0",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/e1860ade6f2b82f4f69fdef580bb57c7"
+  },
+  {
+   "key": "3f6e615fd13905bc829501484797a9f5",
+   "hash": "DypLjls93sGPbLo52tXUAWFjuonxF-DnzrAl8Pmrn3o",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/3f6e615fd13905bc829501484797a9f5"
   },
   {
    "key": "633d23215559e4f9b39196b1342d4c0a",
@@ -984,6 +1026,20 @@
    "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/68edeac22d60f0a5b5bede63b2972753"
   },
   {
+   "key": "932819186a897bb98c171531af1681f5",
+   "hash": "fB1_jBGKLN99AyZUiDkmqAygXakdqzlCMeYru-H7_LM",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/932819186a897bb98c171531af1681f5"
+  },
+  {
+   "key": "646ba74238a9f21237960a3b84d7e013",
+   "hash": "OGdCCOBQSO_SVGhc9AdhOCUHSTIaXm6RQKjfGqBXYGA",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/646ba74238a9f21237960a3b84d7e013"
+  },
+  {
    "key": "d22057103d097665603ebb2a17f11d56",
    "hash": "qhmnd8K6H0M-ircJQwbPlLucFkxl_AYIgh8pbzEAUCk",
    "contentType": "image/webp",
@@ -1024,6 +1080,20 @@
    "contentType": "image/webp",
    "fileExtension": ".webp",
    "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/f9784d41413c812c209d518161932a07"
+  },
+  {
+   "key": "a86d543c51b842f06086d11cddc52c38",
+   "hash": "z3pLCUfXELxi_PRs81OQ3Mo_MfbqYH8DELwqQfk23Qg",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/a86d543c51b842f06086d11cddc52c38"
+  },
+  {
+   "key": "2626c6c83bb70b80f0035205d0e4d589",
+   "hash": "HCE1n7YF81G7CgTh__nrgpwJrgh-PKihnFqtX3PhP2E",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/2626c6c83bb70b80f0035205d0e4d589"
   },
   {
    "key": "b0d9117ed6a67ebd584385a891bbc7be",
@@ -1082,6 +1152,20 @@
    "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/1b8852a0c67899bbb42c70c9c1a8bb76"
   },
   {
+   "key": "670a545b64068187ba8e357eea283d92",
+   "hash": "VRJdSm7mwmIWQ_dpFtBYNN1gxa92KcQEQdVBQaSIlFg",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/670a545b64068187ba8e357eea283d92"
+  },
+  {
+   "key": "77c85b38f257853b4ddecbc46f71c29c",
+   "hash": "Qif_4Mn-1xA5B5l5xkeRwZ17FVAEH5Nkd3ZUXQi8q-Q",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/77c85b38f257853b4ddecbc46f71c29c"
+  },
+  {
    "key": "fd2872ae2e99697703a6f2f53f862f0d",
    "hash": "65vPb2sYV71MlP-_ZgQug2rrb7h2G7Rfc5uyKOw-e7A",
    "contentType": "image/webp",
@@ -1094,6 +1178,20 @@
    "contentType": "image/webp",
    "fileExtension": ".webp",
    "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/73c1e9002d5b8c2e0d058a235a0f5b1c"
+  },
+  {
+   "key": "601c4aae7c94b6b6bea132b5274d711b",
+   "hash": "rUO3j6hBZWjxMcTXLo6ECFyEMt1veRKWc3d8j1e8b3w",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/601c4aae7c94b6b6bea132b5274d711b"
+  },
+  {
+   "key": "66004ef264eb22b2ea9ccc17e498d5d6",
+   "hash": "u6gImkNjxu5CSj4i7Aeuh7GXsHDv-AAk1q7GMaIYS90",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/66004ef264eb22b2ea9ccc17e498d5d6"
   },
   {
    "key": "259429657a2b9f043dcf08bc17b76405",
@@ -1192,6 +1290,20 @@
    "contentType": "image/webp",
    "fileExtension": ".webp",
    "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/766d04549e4ce03232abf1d2033222ae"
+  },
+  {
+   "key": "e2abe8a735e6fb6c8c2046fb7cfc82fe",
+   "hash": "YOAwEVPEHs7FeJswRBGg4natviOYNIH-4bYYFqV9O1E",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/e2abe8a735e6fb6c8c2046fb7cfc82fe"
+  },
+  {
+   "key": "b08c48772254d595d05ad934f4df726f",
+   "hash": "HyV_RrPtwCtM4vCbAL4VodySgMMjZlNm5qDu93zjCxs",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/b08c48772254d595d05ad934f4df726f"
   },
   {
    "key": "774cfcb45c18c4e9bd51fea199b64e9b",
@@ -1306,6 +1418,48 @@
    "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/00f83435505ce97cefcf0d4af752c118"
   },
   {
+   "key": "e5aae0332ccac4083bed09bfb53a2483",
+   "hash": "OzQkV8yUi8yBXzVHGiXGTkLC5hFfZWeJn-vQVsczPIA",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/e5aae0332ccac4083bed09bfb53a2483"
+  },
+  {
+   "key": "0604fedc37ece26b1999c2f4c78d46fd",
+   "hash": "8wRcso9o6aRc9ZwpjxYaMdxUKM9JLzv7HNIYqqTwqr8",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/0604fedc37ece26b1999c2f4c78d46fd"
+  },
+  {
+   "key": "8f448c079e7e4b8622ff8b7467f8f44b",
+   "hash": "t_plL_ui1jEbg_E8p9qNFRuFvWaRBxsk85jTcW3shtw",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/8f448c079e7e4b8622ff8b7467f8f44b"
+  },
+  {
+   "key": "99bc77b2829c2f2a1535381af9742f52",
+   "hash": "nWI4T_eOt_G0F2rytCycYuTUOqCMKLNP_gdTq8gYfaE",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/99bc77b2829c2f2a1535381af9742f52"
+  },
+  {
+   "key": "ec98973680d8185bf328ce7cfdeb5d6d",
+   "hash": "IC_X23ZzDnIIo1FFZw7eRtIT9Hg4dzCLddTj2lvv2XA",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/ec98973680d8185bf328ce7cfdeb5d6d"
+  },
+  {
+   "key": "60d8f797639c08a14bcd20b2948c82ac",
+   "hash": "URrO_cYUczJo7A5W7TM7gizyLhHihQXiEKXm-hWz46s",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/60d8f797639c08a14bcd20b2948c82ac"
+  },
+  {
    "key": "344b49ca0e55b08ecbf509638036287b",
    "hash": "n0oOLDjX2qgv9hp7s25jjykY_1FSsotSUYEGN7el3VI",
    "contentType": "image/webp",
@@ -1404,6 +1558,20 @@
    "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/d7e3423ecd720d24e11ad88adf679b5d"
   },
   {
+   "key": "482a776062002679e6a3a9d789f153b5",
+   "hash": "3aEwdbBDcLdcAQt5iMrESd72JgpwhIG7w64nKwRdS-w",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/482a776062002679e6a3a9d789f153b5"
+  },
+  {
+   "key": "6184baa63db15843fe216cd745d2c566",
+   "hash": "ysXGeEKfyVPOcn0Fh4QiJy7WRPcN6251cqABoZtZ4O8",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/6184baa63db15843fe216cd745d2c566"
+  },
+  {
    "key": "0442116dab9fdc8274d02f3a77d1f976",
    "hash": "0EFDucP-NmW31BNwvYfR2eGxzbS9dMi9I_7yEOZiIQ8",
    "contentType": "image/webp",
@@ -1474,6 +1642,20 @@
    "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/cdef9e625d3f78d6c83d66d4f3523157"
   },
   {
+   "key": "c5d5dd6b8bc9268c853d2d51f9427808",
+   "hash": "iISzdMyuYoxSWIyAk8xsOTkunjtODMoTDpJaABXb-MY",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/c5d5dd6b8bc9268c853d2d51f9427808"
+  },
+  {
+   "key": "20a70e5481d2c3280c39ff9c0c34c809",
+   "hash": "LAzVzgOuj343qtDhPhsF_xmaOcmnAUA1XaKWqsOEpto",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/20a70e5481d2c3280c39ff9c0c34c809"
+  },
+  {
    "key": "0c7295015bca598489d3388814b2db08",
    "hash": "viNptZmZk5YBMxRk46Nu_G77OEwyO5_nteiEfEWmB44",
    "contentType": "image/webp",
@@ -1500,6 +1682,34 @@
    "contentType": "image/webp",
    "fileExtension": ".webp",
    "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/caff6bebaff6937331ca469a0aa010ba"
+  },
+  {
+   "key": "b3c8428581c37b78b0f65bce1a27fec9",
+   "hash": "Zk1rYvSgbEE9EcO11opivaxeN1OlhCjdfKfZNiklFRw",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/b3c8428581c37b78b0f65bce1a27fec9"
+  },
+  {
+   "key": "9293cf4ab504a3ebb8c6e406db92c029",
+   "hash": "CwSn46V6uOBIIdYAYzGxSRc-gJC8b3jsEhRhGLk8Gmg",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/9293cf4ab504a3ebb8c6e406db92c029"
+  },
+  {
+   "key": "e27d7d2fd7b3abe80a4fa00cebf5c6e3",
+   "hash": "D3Pzz5zdzBgXcO0xja_0v6UJM-1F4BshOlzuMmuqMeA",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/e27d7d2fd7b3abe80a4fa00cebf5c6e3"
+  },
+  {
+   "key": "805f5625704b3d42bfb2f2d8171e4286",
+   "hash": "33yiwX2_SHpFc4D0iQWTbUboXXhgFhT0C-HspaBi7B4",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/805f5625704b3d42bfb2f2d8171e4286"
   },
   {
    "key": "9d81687a33a0288c50c517122eac91e2",
@@ -1796,6 +2006,34 @@
    "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/077d861ba9c9fd026586d0687b9aa310"
   },
   {
+   "key": "9cd5658712661a757f460d4019ebdf6b",
+   "hash": "aaOcYQRmUcKPljhleg-xSXtlMM4-DFufZ9P8yAcn_8U",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/9cd5658712661a757f460d4019ebdf6b"
+  },
+  {
+   "key": "442c97866bc59dc21af91d9fcaff9721",
+   "hash": "7v5bqO_Y9zjSNQM7_b0OyASMfvRgYEEVXDXDgtoTPnY",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/442c97866bc59dc21af91d9fcaff9721"
+  },
+  {
+   "key": "8360d007d3b7f5c53490d5a82d1caff9",
+   "hash": "g5IvjM96Lb1qgo6nsnbs1wZ0fjDWoIirpyW3f8Pt16o",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/8360d007d3b7f5c53490d5a82d1caff9"
+  },
+  {
+   "key": "5d111bcefb499f932adb4ced0b9ee10d",
+   "hash": "CCA8DOZQLvGqwqV7vMZTYdQ43HpQK0E7XiGeNcApN3Q",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/5d111bcefb499f932adb4ced0b9ee10d"
+  },
+  {
    "key": "7a275a8c141e8c43062e66f18ca246a0",
    "hash": "vybbIMmJAZh_eFdfAIlfqwBPKMXlD4loqTD6gnCGQcE",
    "contentType": "image/webp",
@@ -1866,6 +2104,20 @@
    "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/08811621f64b07347ae656b0e07f4cdf"
   },
   {
+   "key": "4d7be3499ad3bf6d33950c30519da198",
+   "hash": "U4NXvdNp9h89ykqgXQO87UtJR_rZGMo3cbIrBZfdzOo",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/4d7be3499ad3bf6d33950c30519da198"
+  },
+  {
+   "key": "b932380fa08b0bba22cfbb8c4960a0f7",
+   "hash": "yJolf5-c5lTMda1U0nWMOk8h-efYP82niVxtLjOhLgE",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/b932380fa08b0bba22cfbb8c4960a0f7"
+  },
+  {
    "key": "8301b086ca3f0d74d939187be544ab85",
    "hash": "CBaDMFEf8aNvhViLKZAjxwcTRdByD1vAdNtYtry8aNQ",
    "contentType": "image/webp",
@@ -1878,6 +2130,20 @@
    "contentType": "image/webp",
    "fileExtension": ".webp",
    "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/a4e51a40f5bda5aa5727bb30607444a5"
+  },
+  {
+   "key": "7b6c8729034c15c0020617e981cb0c4a",
+   "hash": "Z6JGhqtxMvjje2OqYB89dWwdUS2Y-Z2a1o9wvuRVp_U",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/7b6c8729034c15c0020617e981cb0c4a"
+  },
+  {
+   "key": "664dbaeb7303b3ae312a7e683b5920ab",
+   "hash": "cKWb6mp_OTWYFOTTBSeDBVF0cXadTx6HZ0TZ0lLek9U",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/664dbaeb7303b3ae312a7e683b5920ab"
   },
   {
    "key": "7ade88b60398d4ffd5f36ddd37a1936e",
@@ -1950,6 +2216,20 @@
    "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/c4a852370bf6ede71c885b3853816999"
   },
   {
+   "key": "0eeec88936d61013bead5927362c5eeb",
+   "hash": "qLedZ_lAqyVXmkROWNHvKobH3_oEpm7aFfRwnnZXKNA",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/0eeec88936d61013bead5927362c5eeb"
+  },
+  {
+   "key": "4b2dd2ff15d12b587f516cfea33fd3c1",
+   "hash": "xZJ1u2ADAu5RP6SBW5cuPyurSoaxttI2XqWWgQFIWTw",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/4b2dd2ff15d12b587f516cfea33fd3c1"
+  },
+  {
    "key": "b40ddce29bf3762dde745ad59fe22329",
    "hash": "aHILdAZc3kjA1smp2P-EoStKrmfey60YxeDgKeJWM_M",
    "contentType": "image/webp",
@@ -1962,6 +2242,48 @@
    "contentType": "image/webp",
    "fileExtension": ".webp",
    "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/49551f9d3f8c1b3bf57da700a53704c1"
+  },
+  {
+   "key": "61777372b95c5edbfbb525f4dde6a161",
+   "hash": "LPuz3i4t0ER6FUqco-jYRxNgdX3o1acZsAQ2cPewQEc",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/61777372b95c5edbfbb525f4dde6a161"
+  },
+  {
+   "key": "f9e7f98c839c509a64985ec81ceb8e58",
+   "hash": "niiXkXz6tzTuu3ugkRdD1OPkzMBJHMMTZb711eGxr28",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/f9e7f98c839c509a64985ec81ceb8e58"
+  },
+  {
+   "key": "ca4412e66c26c212757581c6c96448bd",
+   "hash": "O8cb4Ibh5MCxChbdh_8UE7X_veLqln6mWTuLUBNKnRQ",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/ca4412e66c26c212757581c6c96448bd"
+  },
+  {
+   "key": "ff58a320d4ae3fa5669e58fc269e5671",
+   "hash": "JQKIg4rf8jRa0TnsZT4UFq4cS9RQvyj7S3_g8Of2gKA",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/ff58a320d4ae3fa5669e58fc269e5671"
+  },
+  {
+   "key": "60d5c8a189459fc3d6fb039253d55ced",
+   "hash": "AvJ-UbywhjvlN5xCL2TBW4Mh6LyiZzbbqjFaQWXK788",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/60d5c8a189459fc3d6fb039253d55ced"
+  },
+  {
+   "key": "9fde8432996083972491122348d0bf6b",
+   "hash": "GFHGcEZoJnxtMpW1e_7JczNo7CYztQ_2RMwfXYHCzqM",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/9fde8432996083972491122348d0bf6b"
   },
   {
    "key": "e3af30ea3c8215d4c8b979ad10243efe",
@@ -2032,6 +2354,20 @@
    "contentType": "image/webp",
    "fileExtension": ".webp",
    "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/531d8574a402966e8142cb9a034e9684"
+  },
+  {
+   "key": "c29fb7028b9fb294c7d90a791296a0ce",
+   "hash": "GkITpQY6tn5TjM-f7p_MSJyPOeTpxfLpnj72zQdppi4",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/c29fb7028b9fb294c7d90a791296a0ce"
+  },
+  {
+   "key": "9ba1c2c3a98e0b3a5043d672c06941b3",
+   "hash": "dqOYvMw1lmkcuYcRAGULxrkv2TAkIbHIJtxEvgn26hI",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/9ba1c2c3a98e0b3a5043d672c06941b3"
   },
   {
    "key": "c7083ad9376313f49eedb54c5aae09cb",
@@ -2202,6 +2538,20 @@
    "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/7d95526bdf56e00d80dc5d845b4fbf33"
   },
   {
+   "key": "88b2d2e82a8ca909e635be7130b1b33f",
+   "hash": "DZfzfIVsFezdjxuN5la2yvQj8KKIrDM-TtyKItXniNA",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/88b2d2e82a8ca909e635be7130b1b33f"
+  },
+  {
+   "key": "12e464d9e0dd5dde324e826603fbbf0d",
+   "hash": "2mq4wsZTqZBDzSt1OGL5oEoriITK9sZRj-ecyjuvMo8",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/12e464d9e0dd5dde324e826603fbbf0d"
+  },
+  {
    "key": "f995d094a35f4ed417bbeb7c7a9914ed",
    "hash": "RRSGLmjMOo5d9RWUwMoS7AU32vo3sj24YpFFpiAMEik",
    "contentType": "image/webp",
@@ -2214,6 +2564,20 @@
    "contentType": "image/webp",
    "fileExtension": ".webp",
    "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/02213bf825e223f1d3b7eb3bff55bdf3"
+  },
+  {
+   "key": "e7ac64ea0375fafd890cdc229b4a94c0",
+   "hash": "vtPCL6brkViU8x_YwRfrY8oJHzcZiXBKnM0k1ntFJHM",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/e7ac64ea0375fafd890cdc229b4a94c0"
+  },
+  {
+   "key": "fb915e5ec977cc988cde3ad1fa106699",
+   "hash": "Np9hgwu7f-sDufKB_mmVlU-IwWvzE8aJVAIQ1QvIukA",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/fb915e5ec977cc988cde3ad1fa106699"
   },
   {
    "key": "170881091a83cf81e865b98e5911dcc6",
@@ -2242,6 +2606,34 @@
    "contentType": "image/webp",
    "fileExtension": ".webp",
    "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/e1a46a58978950599bb5c5637f995133"
+  },
+  {
+   "key": "0946427f2ce7fe94a64ca45141b6f520",
+   "hash": "s0SBNXq0OZl43lYMKKz5DDLHXNsccRY4HkUePgpWvlI",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/0946427f2ce7fe94a64ca45141b6f520"
+  },
+  {
+   "key": "14298d5deeb4607e01cd230a5e3e748f",
+   "hash": "D_cbvyiOmtamrfEmZgxCRMbT3KqpV6NM4UXRdoIO2RA",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/14298d5deeb4607e01cd230a5e3e748f"
+  },
+  {
+   "key": "8070bc10c1b08e01f86006445a11d121",
+   "hash": "6yzZRjTPrNk-1VRt15dyhF0z-Un_vbj5kUdr64EHAF4",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/8070bc10c1b08e01f86006445a11d121"
+  },
+  {
+   "key": "406cceb1e68d1302bcf2eff4e6edde45",
+   "hash": "x-8yJ0-DF1mrafe1qC9pCPTFmWonrdymZL8cookHPa0",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/406cceb1e68d1302bcf2eff4e6edde45"
   },
   {
    "key": "c64b2ae549ad6acf4f8f7430ffeace67",
@@ -2398,6 +2790,20 @@
    "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/d6c109103768c2e79171f43b0bd762de"
   },
   {
+   "key": "2fad29ff3669928cb1b6f19da5aba669",
+   "hash": "C_6tZeXLMINm6Spr-mQoYZlI5C5sHJDDoWMu3wqudlw",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/2fad29ff3669928cb1b6f19da5aba669"
+  },
+  {
+   "key": "189fd86d8e5329fde92c56a86af4592a",
+   "hash": "i6cu5D3FWT72CBjAcZ8PYtfv0Ye5l4Z6694mI7Jp9uI",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/189fd86d8e5329fde92c56a86af4592a"
+  },
+  {
    "key": "de917dc03c54d4d390428b207dcb4bd6",
    "hash": "da2nPKQPjFBKrkPHsqATvrSWtHBOD0Gb0LLZTbJ-KGg",
    "contentType": "image/webp",
@@ -2538,6 +2944,20 @@
    "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/34b54fd69b08bab2e77d245cff29a9a4"
   },
   {
+   "key": "6156a74680ecda2b81fef37ea5392ca0",
+   "hash": "7JiMiMzZwVv_nlKoUSFWGPXNZZfe9qYjJP1eGOnjKc8",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/6156a74680ecda2b81fef37ea5392ca0"
+  },
+  {
+   "key": "1f980fe2f9eff277ad9fe5ca2882febc",
+   "hash": "TMTuOD-KBdm2IAVMGP9eE_bLrh07do9cVjWaAofXt9Q",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/1f980fe2f9eff277ad9fe5ca2882febc"
+  },
+  {
    "key": "bfa9f52ace338f9b2288b8bbad9eaf67",
    "hash": "OPfTXp1pajxcOH-UIMN4z3jw1toByoNYbxKVMNA_syw",
    "contentType": "image/webp",
@@ -2564,6 +2984,20 @@
    "contentType": "image/webp",
    "fileExtension": ".webp",
    "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/f7404acdcb6baa54b803385b6c4d8d85"
+  },
+  {
+   "key": "41f48fe41aa92df16b5a84302772bc93",
+   "hash": "PZsJMgWaUxU4ozq1OlRUbXr71VzhXBpINwnY4KfC0VI",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/41f48fe41aa92df16b5a84302772bc93"
+  },
+  {
+   "key": "4627fb0397fb73de4cec822c7d4130fd",
+   "hash": "jn2QDBvMaWFfArgeM-bNXYb2JqQnfvKavl-I9aoaWcE",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/4627fb0397fb73de4cec822c7d4130fd"
   },
   {
    "key": "7ed0378a76c1ce0db16d535934a2de45",
@@ -2622,6 +3056,34 @@
    "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/4eb19cd8f1c141839f67dcd10b1dd91e"
   },
   {
+   "key": "ec3c06255e8a13f643667aef76ffcc73",
+   "hash": "Os1xrqsC0CcwLW29YkCR7u227OQnyH7iRg4VZNUc-Og",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/ec3c06255e8a13f643667aef76ffcc73"
+  },
+  {
+   "key": "275c03b9e77fc3e4e39b058673246495",
+   "hash": "vloV7mYJ2mhNrw82ZpthZ6zNMT7ppwcveLlM-nDsLRM",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/275c03b9e77fc3e4e39b058673246495"
+  },
+  {
+   "key": "28dcbcf7b70227630c4956b869655c1d",
+   "hash": "_IhvQYxd84oad1QwVSpWpJr17HU4TVBmyep9bwhDST0",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/28dcbcf7b70227630c4956b869655c1d"
+  },
+  {
+   "key": "810e4e053b1dd2941d591a14e46d013d",
+   "hash": "5jaL-3Q55uTmDp553MH98Y63m2hkwdqIesXIKE1byR8",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/810e4e053b1dd2941d591a14e46d013d"
+  },
+  {
    "key": "aa4602f310806b7ee42e9bce3af27c3e",
    "hash": "KIQvNN7Mg-ftXdNy5CizkuM1BkvI-qXI2fBmIzg168U",
    "contentType": "image/webp",
@@ -2650,6 +3112,34 @@
    "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/446e530dd45e00fd034581f6215968a9"
   },
   {
+   "key": "b8460ff6cadd712274781d112d8f37d6",
+   "hash": "Bjlyhzt-5Yhi4KidvkzRN0J7vZiFhjPPU96VFecObJo",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/b8460ff6cadd712274781d112d8f37d6"
+  },
+  {
+   "key": "adbec03cf87d3f30c68b166733849dd9",
+   "hash": "hDi3NQtNI-2gat7BVe8bbQdtao2URMfQLabazPcshc4",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/adbec03cf87d3f30c68b166733849dd9"
+  },
+  {
+   "key": "f93a9bffee47741b22355a4dc3224fa6",
+   "hash": "iOykn6KNebMtAV_RXbgFlb_w5hzXQ6-nMxa-73CLmRY",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/f93a9bffee47741b22355a4dc3224fa6"
+  },
+  {
+   "key": "006940831ef1c0b296dc3ef2968e652a",
+   "hash": "Va8Qa9JUKoZ77onBn19MIAlWoS2o-vi40AJ53Iu7gOQ",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/006940831ef1c0b296dc3ef2968e652a"
+  },
+  {
    "key": "ebadf1e3a8efd2395c4a20e68963c904",
    "hash": "R27ulvLE3WGmegstGu7KrJwofF9UaoFerqHa5ysOmGU",
    "contentType": "image/webp",
@@ -2662,6 +3152,20 @@
    "contentType": "image/webp",
    "fileExtension": ".webp",
    "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/3dc325b7f42fed52f1c591b4a1d87931"
+  },
+  {
+   "key": "3bba5a52576a3eeadf4a9903320cb920",
+   "hash": "RBIeb0n0QRcvNcdO96TJZcu164hbVVej2-21Ai31DLw",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/3bba5a52576a3eeadf4a9903320cb920"
+  },
+  {
+   "key": "a80a44d4886d80cb7014b71c351a64ef",
+   "hash": "v_jqzikTWzI5ixFzDObEUeP8a4buG18hETDPWEN-POI",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/a80a44d4886d80cb7014b71c351a64ef"
   },
   {
    "key": "e47d9a9f72a16f3bd9bae595fd385e5c",
@@ -2720,6 +3224,20 @@
    "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/0654a99094cf67e77bc0f7f23676d032"
   },
   {
+   "key": "a18dc534049c4eeb958d342a6ffbc8e7",
+   "hash": "xYPyLqRcho1bi5EjiJv63JxsKXZxn2j-yN6o10AFQQo",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/a18dc534049c4eeb958d342a6ffbc8e7"
+  },
+  {
+   "key": "10e93af88c9e315cddda542f22851bfe",
+   "hash": "9IY3u1B50wo10EzIZ97dkK--hwKwYQacwngA77cF9mA",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/10e93af88c9e315cddda542f22851bfe"
+  },
+  {
    "key": "2fdde92609f2d031634a3d13385394d2",
    "hash": "bhI3NhoiIwlrcKHIzaTGD_SghguShevf8shFCMzOv5I",
    "contentType": "image/webp",
@@ -2732,6 +3250,20 @@
    "contentType": "image/webp",
    "fileExtension": ".webp",
    "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/048c23c2b199bf4f39c785e8006e583e"
+  },
+  {
+   "key": "2d837fa7fbc934e5b7a769a26c8c6b4a",
+   "hash": "5uvyuXGXo8LvWjXYf6zqtyDeTXNuiWFOvi9tcLf89wY",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/2d837fa7fbc934e5b7a769a26c8c6b4a"
+  },
+  {
+   "key": "0e2d6441d3bce985525133780936f750",
+   "hash": "_RdSmPjABWFWG-1ElkxxuTTcBucmvsLLRfhOndqtuXY",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/0e2d6441d3bce985525133780936f750"
   },
   {
    "key": "2b5b11e948ac1662bd5db9293e8ad0b4",
@@ -2788,6 +3320,20 @@
    "contentType": "image/webp",
    "fileExtension": ".webp",
    "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/9f01921e86e449be94ab33ede48203c3"
+  },
+  {
+   "key": "a4f5f964bc08658488b293766512e103",
+   "hash": "i9_Hznv45KaiMzyi5C2jQ1d3jQygw2EGPUYQqA1M_6E",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/a4f5f964bc08658488b293766512e103"
+  },
+  {
+   "key": "730c0ba426817e7f3c14a821466581bd",
+   "hash": "YNRVNvwGC-efQ45TDFqsVQeGCpdCHBGkb0JAJX2f5C4",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/730c0ba426817e7f3c14a821466581bd"
   },
   {
    "key": "82797617872d75fc9c0d04e1277b988e",
@@ -2900,6 +3446,20 @@
    "contentType": "image/webp",
    "fileExtension": ".webp",
    "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/45ed0d73ac384bd33faf6cfacb296d6c"
+  },
+  {
+   "key": "a3b673080dc5500f4645999689177a36",
+   "hash": "17F6Z3HRRBbC1lYog_0SrgiDZuKlhJCyrW1Nljzizqk",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/a3b673080dc5500f4645999689177a36"
+  },
+  {
+   "key": "ff74ed2b921b8b24e2ed82e868595397",
+   "hash": "3yDs5aiZofPJQT5GqygiMxZSZimVySrdJcFOGzR8kg4",
+   "contentType": "image/webp",
+   "fileExtension": ".webp",
+   "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/assets/ff74ed2b921b8b24e2ed82e868595397"
   },
   {
    "key": "5fa8ec13ad5db700063e77033d0a563c",
@@ -3734,7 +4294,7 @@
    "name": "Stack",
    "slug": "stack",
    "scheme": "stackgym",
-   "version": "0.13.0",
+   "version": "0.14.0",
    "runtimeVersion": "1",
    "updates": {
     "url": "https://raw.githubusercontent.com/Slicon123/stack-updates/main/android-1.json",
